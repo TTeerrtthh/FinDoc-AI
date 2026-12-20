@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+.streamlit/secrets.toml
+
+data/documents/
+data/vector_store/
+
+.pytest_cache/
+*.log
